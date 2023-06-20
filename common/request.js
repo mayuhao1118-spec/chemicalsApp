@@ -1,7 +1,6 @@
 import VUE_APP_BASE_URL from './constant.js';
 
 let server_url = VUE_APP_BASE_URL;
-console.log("url",server_url)
 let token = uni.getStorageSync('tk');
 export function service(options = {}) {
 	console.log(("option",options))
