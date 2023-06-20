@@ -1,0 +1,138 @@
+{
+	"easycom": {
+			"^u-(.*)": "@/uni_modules/uview-ui/components/u-$1/u-$1.vue"
+		},
+	"pages": [
+		{
+		    "path" : "pages/index/index",
+		    "style" :                                                                                    
+		    {
+				"navigationStyle": "custom",
+		        "navigationBarTitleText": "",
+		        "enablePullDownRefresh": false
+		    }
+		},
+        {
+            "path" : "pages/tabBar/notice/notice",
+            "style" :                                                                                    
+            {
+				"navigationStyle": "custom",
+                "navigationBarTitleText": "",
+                "enablePullDownRefresh": true,
+				"app-plus": {
+					"scrollIndicator": "none",
+					"pullToRefresh": {
+						"support": true,
+						"color": "#000000",
+						"style": "circle"
+					}
+				}
+            }
+        },
+		{
+		    "path" : "pages/tabBar/notice/detail",
+			"style" :
+			{
+				"navigationStyle": "custom",
+			    "navigationBarTitleText": "",
+			    "enablePullDownRefresh": false,
+				"app-plus": {
+					"scrollIndicator": "none"
+				}
+			}
+		},
+		{
+            "path" : "pages/tabBar/response/response",
+            "style" :                                                                                    
+            {
+				"navigationStyle": "custom",
+                "navigationBarTitleText": "",
+                "enablePullDownRefresh": true,
+				"app-plus": {
+					"scrollIndicator": "none",
+					"pullToRefresh": {
+						"support": true,
+						"color": "#000000",
+						"style": "circle"
+					}
+				}
+            }
+        },
+		{
+		    "path" : "pages/tabBar/examine/examine",
+		    "style" :                                                                                    
+		    {
+				"navigationStyle": "custom",
+		        "navigationBarTitleText": "",
+		        "enablePullDownRefresh": true,
+				"app-plus": {
+					"scrollIndicator": "none",
+					"pullToRefresh": {
+						"support": true,
+						"color": "#000000",
+						"style": "circle"
+					}
+				}
+		    }
+		},
+		{
+		    "path" : "pages/tabBar/count/count",
+		    "style" :                                                                                    
+		    {
+				"navigationStyle": "custom",
+		        "navigationBarTitleText": "",
+		        "enablePullDownRefresh": true,
+				"app-plus": {
+					"scrollIndicator": "none",
+					"pullToRefresh": {
+						"support": true,
+						"color": "#000000",
+						"style": "circle"
+					}
+				}
+		    }
+		}
+    ],
+	"globalStyle": {
+		"navigationBarTextStyle": "black",
+		"navigationBarTitleText": "uni-app",
+		"navigationBarBackgroundColor": "#F8F8F8",
+		"backgroundColor": "#F8F8F8",
+		"app-plus": {
+			"background": "#efeff4"
+		}
+	},
+	"tabBar": {
+		"borderStyle": "black",
+		"selectedColor": "#48bff4",
+		"color": "#444444",
+		"custom": true,
+		"list": [
+			{
+				"pagePath": "pages/tabBar/notice/notice"
+				// "iconPath": "static/notice1.png",
+				// "selectedIconPath": "static/notice1-selected.png",
+				// "text": "工作通知"
+			},
+			{
+				"pagePath": "pages/tabBar/response/response"
+				// "iconPath": "static/mine1.png",
+				// "selectedIconPath": "static/mine1-selected.png",
+				// "text": "我的叫应"
+			},
+			{
+				"pagePath": "pages/tabBar/examine/examine"
+				// "iconPath": "static/notice1.png",
+				// "selectedIconPath": "static/notice1-selected.png",
+				// "text": "通知审核"
+			},
+			{
+				"pagePath": "pages/tabBar/count/count"
+				// "iconPath": "static/mine1.png",
+				// "selectedIconPath": "static/mine1-selected.png",
+				// "text": "信息统计"
+			}
+
+		]
+	}
+}

@@ -1,0 +1,50 @@
+import VUE_APP_BASE_URL from './constant.js';
+
+let server_url = VUE_APP_BASE_URL;
+console.log("url",server_url)
+let token = uni.getStorageSync('tk');
+export function service(options = {}) {
+	console.log(("option",options))
+	options.url = `${server_url}${options.url}`;
+	//配置请求头
+	if(uni.getStorageSync('tk')){
+		options.header = {
+			'Content-type': options.header || 'application/json',
+			'tk':uni.getStorageSync('tk'),
+			'uid': uni.getStorageSync('uid')
+		};
+	}
+	else {
+		options.header = {
+			'Content-type': options.header || 'application/json'
+		};
+	}
+	return new Promise((resolved, rejected) => {
+		//成功
+		options.success = (res) => {
+			if (Number(res.data.code) == 100) { 
+				resolved(res.data);
+			} else {
+				uni.showToast({
+					icon: 'none',
+					duration: 3000,
+					position: 'top',
+					title: `${res.data.msg}`
+				});
+				rejected(res.data.msg); 
+				uni.navigateTo({
+				  url: '/pages/index/index'
+				})
+			}
+		}
+		options.fail = (err) => {
+			uni.showToast({
+				icon: "none",
+				title: '服务响应失败'
+			});
+			rejected(err); 
+		}
+		uni.request(options);
+ 
+	});
+}
