@@ -45,7 +45,7 @@
 									<u-button @click="toDetail(item)"v-if="item.buttonContent == '已叫应'" size="mini" style="margin-bottom: 10px;background-color:rgb(17, 204, 33);color: white;">
 										{{item.buttonContent}}
 									</u-button>
-									<u-button v-else-if="item.buttonContent == '未叫应'" type="error" size="mini" style="margin-bottom: 10px;" @click="openDialog(item)">
+									<u-button v-else-if="item.buttonContent == '待叫应'" type="error" size="mini" style="margin-bottom: 10px;" @click="openDialog(item)">
 										{{item.buttonContent}}
 									</u-button>
 									<u-button @click="toDetail(item)" v-else type="error" size="mini" style="margin-bottom: 10px;">
@@ -154,7 +154,7 @@
 		},
 		methods: {
 			getNoticeList() {
-				this.data.searchParams.readStatus = this.isReadOnly ? 0 : null; 
+				this.data.searchParams.readStatus = this.isReadOnly ? 0 : null;
 				this.data.searchParams.emergType = this.checked ? 1 : 2;
 				this.data.searchParams.warningLevel = this.selectedSaleAnalysis =='red' ? 1 : this.selectedSaleAnalysis =='orange' ? 2: this.selectedSaleAnalysis =='yellow'? 3 : 4;
 				getNotice(this.data).then(res => {
