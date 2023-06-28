@@ -25,6 +25,12 @@ const user_other = [
 		"iconPath": "/static/mine1.png",
 		"selectedIconPath": "/static/mine1-selected.png",
 		"text": "我的叫应"
+	},
+	{
+		"pagePath": "pages/tabBar/information/information",
+		"iconPath": "/static/send.png",
+		"selectedIconPath": "/static/send_selected.png",
+		"text": "信息发布"
 	}
 ]
 
