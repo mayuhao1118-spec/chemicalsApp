@@ -1,18 +1,4 @@
-// import Vue from 'vue'
-// import Vuex from 'vuex'
-// import tabBar from './modules/tabBar.js'
-// import getters from './getters.js'
 
-// Vue.use(Vuex)
-
-// const store = new Vuex.Store({
-// 	modules: {
-// 		tabBar
-// 	},
-// 	getters
-// })
-
-// export default store
 import Vue from 'vue'
 import Vuex from 'vuex'
 Vue.use(Vuex)
