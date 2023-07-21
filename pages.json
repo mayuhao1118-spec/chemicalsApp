@@ -42,6 +42,30 @@
 			}
 		},
 		{
+		    "path" : "pages/tabBar/notice/measures",
+			"style" :
+			{
+				"navigationStyle": "custom",
+			    "navigationBarTitleText": "",
+			    "enablePullDownRefresh": false,
+				"app-plus": {
+					"scrollIndicator": "none"
+				}
+			}
+		},
+		{
+		    "path" : "pages/tabBar/firstPage/firstPage",
+			"style" :
+			{
+				"navigationStyle": "custom",
+			    "navigationBarTitleText": "",
+			    "enablePullDownRefresh": false,
+				"app-plus": {
+					"scrollIndicator": "none"
+				}
+			}
+		},
+		{
             "path" : "pages/tabBar/response/response",
             "style" :                                                                                    
             {
@@ -108,6 +132,35 @@
 					}
 				}
 		    }
+		},
+		{
+		    "path" : "pages/tabBar/current/current",
+		    "style" :                                                                                    
+		    {
+				"navigationStyle": "custom",
+		        "navigationBarTitleText": "",
+		        "enablePullDownRefresh": true,
+				"app-plus": {
+					"scrollIndicator": "none",
+					"pullToRefresh": {
+						"support": true,
+						"color": "#000000",
+						"style": "circle"
+					}
+				}
+		    }
+		},
+		{
+		    "path" : "pages/tabBar/weather/weather",
+		    "style" :                                                                                    
+		    {
+				"navigationStyle": "custom",
+			    "navigationBarTitleText": "",
+			    "enablePullDownRefresh": false,
+				"app-plus": {
+					"scrollIndicator": "none"
+				}
+		    }
 		}
     ],
 	"globalStyle": {
@@ -126,6 +179,9 @@
 		"custom": true,
 		"list": [
 			{
+				"pagePath": "pages/tabBar/firstPage/firstPage"
+			},
+			{
 				"pagePath": "pages/tabBar/notice/notice"
 			},
 			{
@@ -139,7 +195,15 @@
 			},
 			{
 				"pagePath": "pages/tabBar/count/count"
+			},
+			{
+				"pagePath": "pages/tabBar/current/current"
+			},
+			{
+				"pagePath": "pages/tabBar/weather/weather"
 			}
+
+			
 
 		]
 	}
