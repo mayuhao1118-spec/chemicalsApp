@@ -1,5 +1,5 @@
 <template>
-	<view>
+	<view style="height: 100%;">
 		<!-- 自定义导航栏 -->
 		<view class="navBarBox fix">
 			<!-- 状态栏占位 -->
@@ -12,8 +12,9 @@
 				</view>
 			</view>
 		</view>
-		<view style="margin-bottom: 50px;">
-		     <web-view :src="webViewUrl"></web-view>
+		<view style="height: 85%;">
+		     <!-- <web-view :src="webViewUrl"></web-view> -->
+			 <iframe :src="webViewUrl" width="100%" height="100%"> </iframe>
 		</view>
 		<tabBar :currentPagePath="page"></tabBar>
 	</view>
@@ -40,7 +41,6 @@
 		},
 		methods: {
 			goBack() {
-				console.log("1111")
 				uni.switchTab({
 				    url:'/pages/tabBar/firstPage/firstPage'
 				});
@@ -81,9 +81,5 @@
 }
 .statusBar{
 	background-color:lightgrey;
-}
-/deep/ .embed-map #detail .table-wrapper {
-    background-color: #f8f8f8;
-	margin-bottom: 50px;
 }
 </style>
