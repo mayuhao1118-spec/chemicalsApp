@@ -61,6 +61,7 @@
 	background-color: red;
 	z-index: 9999;
 	width: 100%;
+  box-shadow: 0 -3px 12px rgba(0,0,0,0.05);
 }
 .u-page__item__slot-icon{
 	width: 24px;
