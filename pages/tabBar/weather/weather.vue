@@ -41,7 +41,6 @@
 		},
 		methods: {
 			goBack() {
-				console.log("1111")
 				uni.switchTab({
 				    url:'/pages/tabBar/firstPage/firstPage'
 				});

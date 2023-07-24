@@ -48,7 +48,7 @@ const user_other = [
 		"pagePath": "pages/tabBar/current/current",
 		"iconPath": "/static/send.png",
 		"selectedIconPath": "/static/send_selected.png",
-		"text": "信息"
+		"text": "我发布的"
 	},
 	{
 		"pagePath": "pages/tabBar/information/information",
