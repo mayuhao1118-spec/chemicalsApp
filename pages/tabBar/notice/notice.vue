@@ -82,11 +82,7 @@
 					</view>
 				</view>
 				<view v-else>
-					<u-empty
-						mode="data"
-						icon="http://cdn.uviewui.com/uview/empty/data.png"
-						margin-top="50%">
-					</u-empty>
+					<u-empty margin-top="40%" text="数据为空" mode="data"></u-empty>
 				</view>
 			</view>
 		</view>
@@ -166,6 +162,7 @@
 		},
 		methods: {
 			getNoticeList() {
+				this.noSpeak = 0;
 				this.data.searchParams.readStatus = this.isReadOnly ? 0 : null;
 				this.data.searchParams.emergType = this.checked ? 1 : null ;
 				this.data.searchParams.warningLevel =  this.selectedSaleAnalysis =='all' ? null : this.selectedSaleAnalysis =='red' ? 1 : this.selectedSaleAnalysis =='orange' ? 2: this.selectedSaleAnalysis =='yellow'? 3 : 4;
