@@ -65,7 +65,6 @@
 						uni.setStorageSync("uid",res.data.uid);
 						uni.setStorageSync('user', res.data);
 						uni.setStorageSync('roleName', res.data.role.roleName);
-						console.log("登录--------",res.data.tk)
 						if(res.data.role.roleName == '工作人员'){
 							this.$store.commit('setRoleId', 'user_other');
 							uni.switchTab({
