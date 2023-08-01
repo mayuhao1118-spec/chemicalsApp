@@ -86,7 +86,7 @@
 			return {
 				data: {
 					pageIndex: 1,
-					pageSize: 10,
+					pageSize: 999999999,
 					searchParams: {
 						emergType: null,//1-紧急；2-常规
 						warningLevel: null,//1-红色预警；2-橙色预警；3-黄色预警；4-蓝色预警

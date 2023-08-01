@@ -64,6 +64,7 @@
 						uni.setStorageSync("tk", res.data.tk);
 						uni.setStorageSync("uid",res.data.uid);
 						uni.setStorageSync('user', res.data);
+						uni.setStorageSync('unittype',res.data.unittype);
 						uni.setStorageSync('roleName', res.data.role.roleName);
 						if(res.data.role.roleName == '工作人员'){
 							this.$store.commit('setRoleId', 'user_other');
