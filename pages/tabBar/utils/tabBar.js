@@ -1,14 +1,14 @@
 const user_leader = [
 			{
 				"pagePath": "pages/tabBar/firstPage/firstPage",
-				"iconPath": "/static/notice1.png",
-				"selectedIconPath": "/static/notice1-selected.png",
+				"iconPath": "/static/home.png",
+				"selectedIconPath": "/static/home_sel.png",
 				"text": "首页"
 			},
 			{
 				"pagePath": "pages/tabBar/current/current",
-				"iconPath": "/static/send.png",
-				"selectedIconPath": "/static/send_selected.png",
+				"iconPath": "/static/notice1.png",
+				"selectedIconPath": "/static/notice1-selected.png",
 				"text": "信息"
 			},
 			// {
@@ -19,14 +19,14 @@ const user_leader = [
 			// },
 			{
 				"pagePath": "pages/tabBar/weather/weather",
-				"iconPath": "/static/notice1.png",
-				"selectedIconPath": "/static/notice1-selected.png",
+				"iconPath": "/static/weather.png",
+				"selectedIconPath": "/static/weather_sel.png",
 				"text": "气象"
 			},
 			{
 				"pagePath": "pages/tabBar/count/count",
-				"iconPath": "/static/notice1.png",
-				"selectedIconPath": "/static/notice1-selected.png",
+				"iconPath": "/static/count.png",
+				"selectedIconPath": "/static/count_sel.png",
 				"text": "信息统计"
 			},
 ]
