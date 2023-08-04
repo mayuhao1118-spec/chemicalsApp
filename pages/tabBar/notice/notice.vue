@@ -436,6 +436,7 @@
   border-radius: 5px;
   box-shadow: 0 3px 12px rgba(0,0,0,0.05);
   height: 100%;
+  margin-bottom: 30px;
 }
 .itemContent{
 	font-size: 16px;

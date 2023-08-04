@@ -13,7 +13,7 @@
       <u-loading-icon></u-loading-icon>
     </div>
 		<!-- 页面内容 -->
-<!--		<view class="responseList" v-if="responseList.length > 0">-->
+		
     <scroll-view :scroll-top="scrollTop" scroll-y="true" class="responseList" @scrolltoupper="upper" v-if="responseList.length > 0"
                  @scrolltolower="lower" @scroll="scroll" lower-threshold="50">
 			<view v-for="(item, index) in responseList" :key="index" class="itemContent" @click="toDetail(item)">
@@ -27,8 +27,6 @@
         </view>
 			</view>
     </scroll-view>
-<!--		</view>-->
-
 		<view v-else>
 			<u-empty
 				mode="data"
@@ -175,6 +173,7 @@
   background: #fff;
   border-radius: 5px;
   box-shadow: 0 3px 12px rgba(0,0,0,0.05);
+  
 }
 .itemContent{
   color: #333;
