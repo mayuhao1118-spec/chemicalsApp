@@ -172,7 +172,7 @@
 		},
 		methods: {
 			getNoticeList() {
-        this.loading = true
+				this.loading = true
 				this.noSpeak = 0;
 				// this.data.searchParams.readStatus = this.isReadOnly ? 0 : null;
 				this.data.searchParams.readStatus = null;

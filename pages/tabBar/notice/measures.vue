@@ -133,6 +133,8 @@
 							title: '提交成功'
 						});
 						this.goBack();
+					}else{
+						 uni.$u.toast(res.msg)
 					}
 				})
 				
