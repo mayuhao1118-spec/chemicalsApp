@@ -194,13 +194,14 @@
 				getMeasureDetail({id: this.detailData.id}).then(res => {
 					if(res.code == 100){
 						if(res.data.baseMeasures && res.data.baseMeasures.length>0 ){
-							console.log('111111')
 							this.cityMessage = '查看措施反馈';
 							this.measureData = res.data;
 						}else {
 							this.cityMessage = '响应措施反馈';
 						}
-					}
+					}else{
+            uni.$u.toast(res.msg)
+          }
 				})
 			},
 			goMeasures() {
