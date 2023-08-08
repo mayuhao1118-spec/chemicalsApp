@@ -42,12 +42,9 @@
 		methods: {
 			click_page(item){
 				let page = '/' + item;
-				uni.switchTab({
-					url: page,
-					success:function(res){
-						console.log(res);
-						console.log("成功")
-					}
+				console.log("跳转",item)
+				uni.reLaunch({
+					url: page
 				})
 			}
 		}

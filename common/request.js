@@ -31,6 +31,8 @@ export function service(options = {}) {
 				});
 				rejected(res.data.msg);
 				setTimeout(()=>{
+					uni.clearStorageSync();
+					uni.clearStorage();
 					uni.navigateTo({
 						url: '/pages/index/index'
 					})
@@ -57,6 +59,11 @@ export function service(options = {}) {
 				icon: "none",
 				title: '服务响应失败'
 			});
+			uni.clearStorageSync();
+			uni.clearStorage();
+			uni.navigateTo({
+				url: '/pages/index/index'
+			})
 			rejected(err); 
 		}
 		uni.request(options);

@@ -12,7 +12,7 @@
 		</view>
 		<view class="measureCard">
 			<view class="head">
-				<u-form :model="form" ref="uForm" label-width="100px">
+				<u-form :model="form" ref="uForm" label-width="80px">
 					<u-form-item label="信息标题 :" >{{form.title}}</u-form-item>
 					<u-form-item label="发布单位 :">{{form.publishingUnit}}</u-form-item>
 					<u-form-item label="发布时间 :">{{form.publishingTime}}</u-form-item>
@@ -20,18 +20,18 @@
 				</u-form>
 			</view>
 			<view class="first" v-if="measureList">
-				<text style="font-size: 16px;margin-bottom: 20px;font-weight: 600;">基础措施</text>
-				<view v-for="(item, index) in measureList" :key="index" style="margin-left: 18px;margin-bottom:10px; font-size:16px;">
+				<text style="font-size: 18px;margin-bottom: 20px;font-weight: 600;">基础措施</text>
+				<view v-for="(item, index) in measureList" :key="index" style="margin-left: 18px;margin-bottom:10px; font-size:15px;">
 					<text style="margin-top: 15px;">{{item}}</text>
 				</view>
 			</view>
 			<view class="second"  v-if="measures!=null">
-				<text style="font-size: 16px;margin-bottom: 20px;font-weight: 600;">补充措施</text>
+				<text style="font-size: 18px;margin-bottom: 20px;font-weight: 600;">补充措施</text>
 				<u--textarea style="margin-top: -5px;" v-model="measures" disabled placeholder="请输入内容" ></u--textarea>
 			</view>
 			<view class="third">
 				<view v-for="(item, index) in images" :key="index">
-					<u-image @click="previewSqs(item,index)" style="margin: 5px; 5px" width="230rpx" height="230rpx" :src="item.url"></u-image>
+					<u-image @click="previewSqs(item,index)" style="margin: 5px; 5px" width="180rpx" height="180rpx" :src="item.url"></u-image>
 				</view>
 			</view>
 		</view>
@@ -116,7 +116,7 @@
 .barText{
   /* margin-left: 20px; */
   text-align: center;
-  width: 85%;
+  width: 90%;
   font-size: 16px;
   /* text-align: center; */
   font-weight: 600;
@@ -149,7 +149,7 @@
 .second{
 	display: flex;
 	flex-direction: column;
-	margin-top: 50px;
+	margin-top: 30px;
 }
 .third{
 	display: flex;

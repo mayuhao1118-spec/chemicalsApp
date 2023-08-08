@@ -14,11 +14,11 @@
 		},
         {
             "path" : "pages/tabBar/notice/notice",
-            "style" :                                                                                    
-            {
+			"style" :
+			{
 				"navigationStyle": "custom",
-                "navigationBarTitleText": "",
-                "enablePullDownRefresh": true,
+				"navigationBarTitleText": "",
+				"enablePullDownRefresh": true,
 				"app-plus": {
 					"scrollIndicator": "none",
 					"pullToRefresh": {
@@ -27,7 +27,7 @@
 						"style": "circle"
 					}
 				}
-            }
+			}
         },
 		{
 		    "path" : "pages/tabBar/notice/detail",
@@ -149,11 +149,11 @@
 		},
 		{
 		    "path" : "pages/tabBar/examine/examine",
-		    "style" :                                                                                    
-		    {
+			"style" :
+			{
 				"navigationStyle": "custom",
-		        "navigationBarTitleText": "",
-		        "enablePullDownRefresh": true,
+				"navigationBarTitleText": "",
+				"enablePullDownRefresh": true,
 				"app-plus": {
 					"scrollIndicator": "none",
 					"pullToRefresh": {
@@ -162,7 +162,7 @@
 						"style": "circle"
 					}
 				}
-		    }
+			}
 		},
 		{
 		    "path" : "pages/tabBar/count/count",
@@ -183,11 +183,11 @@
 		},
 		{
 		    "path" : "pages/tabBar/current/current",
-		    "style" :                                                                                    
-		    {
+			"style" :
+			{
 				"navigationStyle": "custom",
-		        "navigationBarTitleText": "",
-		        "enablePullDownRefresh": true,
+				"navigationBarTitleText": "",
+				"enablePullDownRefresh": true,
 				"app-plus": {
 					"scrollIndicator": "none",
 					"pullToRefresh": {
@@ -196,7 +196,7 @@
 						"style": "circle"
 					}
 				}
-		    }
+			}
 		},
 		{
 		    "path" : "pages/tabBar/weather/weather",
