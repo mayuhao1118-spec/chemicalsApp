@@ -7,6 +7,9 @@
 			<!-- 真正的导航栏内容 -->
 			<view class="navBar">
 				<view class="barText">叫应记录</view>
+				<view >
+					<u-button type="text" @click="loginOut" style="color: blue;margin-right: 5px;">退出</u-button>
+				</view>
 			</view>
 		</view>
     <div v-if="loading" style='display: flex;justify-content: center;position: absolute;width:100%;top: 40%;left: 0'>
@@ -70,6 +73,13 @@
 			uni.hideTabBar();
 		},
 		methods: {
+			loginOut() {
+				uni.clearStorageSync();
+				uni.clearStorage();
+				uni.navigateTo({
+					url: '/pages/index/index'
+				})
+			},
 			getResponseList() {
         this.loading = true
 				getResponse(this.data).then(res => {

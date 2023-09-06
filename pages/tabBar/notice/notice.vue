@@ -7,6 +7,9 @@
 			<!-- 真正的导航栏内容 -->
 			<view class="navBar" >
 				<view class="barText">{{user.name}}收到的工作通知</view>
+				<view >
+					<u-button type="text" @click="loginOut" style="color: blue;margin-right: 5px;">退出</u-button>
+				</view>
 				<!-- <view class="barText">{{registerID}}</view> -->
 				<!-- <view style="flex: 1;" @click="loginOut">退出</view> -->
 			</view>
@@ -174,6 +177,13 @@
 			// uni.startPullDownRefresh();
 		},
 		methods: {
+			loginOut() {
+				uni.clearStorageSync();
+				uni.clearStorage();
+				uni.navigateTo({
+					url: '/pages/index/index'
+				})
+			},
 			getNoticeList() {
 				this.loading = true
 				this.noSpeak = 0;
@@ -245,14 +255,14 @@
 				console.log("触发close")
 				this.getNoticeList();
 			},
-			loginOut() {
-				uni.removeStorageSync('tk');
-				uni.removeStorageSync('uid');
-				uni.removeStorageSync('user');
-				uni.navigateTo({
-				  url: `/pages/index/index` 
-				})
-			},
+			// loginOut() {
+			// 	uni.removeStorageSync('tk');
+			// 	uni.removeStorageSync('uid');
+			// 	uni.removeStorageSync('user');
+			// 	uni.navigateTo({
+			// 	  url: `/pages/index/index`
+			// 	})
+			// },
 			//下拉刷新
 			onPullDownRefresh() {
 				console.log('refresh');
@@ -312,7 +322,7 @@
   box-shadow: 0 3px 12px rgba(0,0,0,0.05);
 }
 .barText{
-	/* margin-left: 20px; */
+	 margin-left: 35px; 
 	text-align: center;
 	width: 85%;
 	font-size: 16px;

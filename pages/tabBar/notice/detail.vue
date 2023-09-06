@@ -9,9 +9,9 @@
 				<view class="navBar">
 					<u-icon name="arrow-left" color="black" size="17" style="margin-left: 8px;" @click="goBack" />
 					<view class="barText">信息详情</view>
-					<view >
+<!-- 					<view >
 						<u-button type="text" @click="loginOut" style="color: blue;margin-right: 5px;">退出</u-button>
-					</view>
+					</view> -->
 				</view>
 			</view>
 		</view>
