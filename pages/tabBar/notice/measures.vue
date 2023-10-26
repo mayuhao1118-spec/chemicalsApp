@@ -52,7 +52,7 @@
 			</view>
 		</view>
 		<view class="measures">
-		<u-button  class="measureBtn" type="primary" @click="submit">提交</u-button>
+		<u-button  class="measureBtn" type="primary" @click="$noMoreClicks(submit)">提交</u-button>
 		</view>
 	</view>
 </template>
@@ -79,7 +79,8 @@
 				measureIds : [],
 				baseUrl: VUE_APP_BASE_URL,
 				list: [],
-				showBtn: false
+				showBtn: false,
+				noClick:true,
 			}
 		},
 		onLoad(options) {
