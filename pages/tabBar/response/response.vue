@@ -112,6 +112,7 @@
 				getDetail({id: item.id}).then(res => {
           console.log("response",res)
 					if(res.code == 100) {
+						uni.setStorageSync('backFlag','response');
 						uni.navigateTo({
 						  url: `/pages/tabBar/notice/detail?data=` + encodeURIComponent(JSON.stringify(res.data))
 						})

@@ -196,6 +196,8 @@
 			},
 			toDetail(item) {
 				console.log("item",item)
+				uni.setStorageSync('backFlag','examine');
+				console.log("uunget",uni.getStorageSync('backFlag'))
 				uni.navigateTo({
 				  url: `/pages/tabBar/notice/detail?data=` + encodeURIComponent(JSON.stringify(item))
 				})

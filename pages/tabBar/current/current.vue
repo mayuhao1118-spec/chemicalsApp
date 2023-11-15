@@ -179,6 +179,7 @@
 			},
 			toDetail(item) {
 				item.responsesRate = item.responsesRate.replace(/%/g, '%25');
+				uni.setStorageSync('backFlag','current');
 				uni.navigateTo({
 				  url: `/pages/tabBar/notice/detail?data=` + encodeURIComponent(JSON.stringify(item))
 				})

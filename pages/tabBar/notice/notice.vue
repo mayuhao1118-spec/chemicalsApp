@@ -239,6 +239,8 @@
 				if (item.responseStatus === 1) {
 					this.updateResponseStatus(item);
 				}
+				uni.setStorageSync('fdetailData', item);
+				uni.setStorageSync('backFlag','notice');
 				uni.navigateTo({
 				  url: `/pages/tabBar/notice/detail?data=` + encodeURIComponent(JSON.stringify(item))
 				})

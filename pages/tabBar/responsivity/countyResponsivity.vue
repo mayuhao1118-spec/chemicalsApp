@@ -122,6 +122,7 @@
 				getMeasureDetail({id: item.id}).then(res => {
 					if(res.code == 100){
 						if(res.data.baseMeasures && res.data.baseMeasures.length>0 ){
+							uni.setStorageSync('backMeasures','county')
 							uni.navigateTo({
 							  url: `/pages/tabBar/responsivity/showMeasures?data=` + encodeURIComponent(JSON.stringify(res.data))
 							})
