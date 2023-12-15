@@ -8,7 +8,7 @@
 			<view class="navBar">
 				<view class="barText">首页</view>
 				<view >
-					<u-button type="text" @click="loginOut" style="color: blue;margin-right: 5px;">退出</u-button>
+					<u-button type="text" @click="loginOut" style="color: #1890ff;margin-right: 5px;width: 65px;">退出</u-button>
 				</view>
 			</view>
 		</view>

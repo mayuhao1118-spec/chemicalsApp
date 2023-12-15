@@ -7,3 +7,11 @@ export function login(data) {
 		data
 	})
 }
+
+export function getLastApp(data) {
+  return service({
+		url: '/app/version/last',
+		method: 'POST',
+		data
+	})
+}

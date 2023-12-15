@@ -123,6 +123,12 @@
 					if(res.code == 100){
 						if(res.data.baseMeasures && res.data.baseMeasures.length>0 ){
 							uni.setStorageSync('backMeasures','county')
+							let obj = {
+								title: this.title,
+								appPageResponseByIdRespDTOS: [item]
+							}
+							console.log("obj",obj)
+							uni.setStorageSync('countyDetail', obj)
 							uni.navigateTo({
 							  url: `/pages/tabBar/responsivity/showMeasures?data=` + encodeURIComponent(JSON.stringify(res.data))
 							})

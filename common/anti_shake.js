@@ -14,7 +14,7 @@ function noMoreClicks(methods, info) {
         }
         setTimeout(()=> {
             that.noClick= true;
-        }, 2000)//时间可以自己定义
+        }, 4000)//时间可以自己定义
     } else {
         // 这里是重复点击的判断
 		uni.showToast({

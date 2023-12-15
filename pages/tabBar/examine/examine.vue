@@ -10,7 +10,7 @@
 					<u-icon style=" margin-left: 13px;" name="arrow-left" color="black" size="17" @click="goBack" />
 					<view class="barText">工作通知审核</view>
 					<view >
-						<u-button type="text" @click="loginOut" style="color: blue;margin-right: 5px;">退出</u-button>
+						<u-button type="text" @click="loginOut" style="color: #1890ff;margin-right: 5px;width: 65px;">退出</u-button>
 					</view>
 				</view>
 			</view>
@@ -208,7 +208,7 @@
 				setTimeout(() => {
 					uni.stopPullDownRefresh();
 					this.getExanineList();
-				}, 1000);
+				}, 2000);
 			},
 			clickSwitch(e) {
 				this.getExanineList();
@@ -261,6 +261,7 @@
 		box-shadow: 0 3px 12px rgba(0,0,0,0.05);
 }
 .barText{
+	margin-left: 20px;
 	text-align: center;
 	width: 85%;
 	font-size: 16px;

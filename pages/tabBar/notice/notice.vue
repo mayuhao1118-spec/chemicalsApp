@@ -8,7 +8,7 @@
 			<view class="navBar" >
 				<view class="barText">{{user.name}}收到的工作通知</view>
 				<view >
-					<u-button type="text" @click="loginOut" style="color: blue;margin-right: 5px;">退出</u-button>
+					<u-button type="text" @click="loginOut" style="color: #1890ff;margin-right: 5px;width: 65px;">退出</u-button>
 				</view>
 				<!-- <view class="barText">{{registerID}}</view> -->
 				<!-- <view style="flex: 1;" @click="loginOut">退出</view> -->
@@ -159,7 +159,7 @@
 					name: ''
 				},
 				page: 'pages/tabBar/notice/notice',
-				registerID: ''
+				registerID: '',
 			}
 		},
 		onShow () {
@@ -271,7 +271,7 @@
 				setTimeout(() => {
 					uni.stopPullDownRefresh();
 					this.getNoticeList();
-				}, 1000);
+				}, 2000);
 			},
 
       upper: function(e) {

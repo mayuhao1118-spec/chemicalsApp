@@ -21,6 +21,7 @@ export function service(options = {}) {
 	return new Promise((resolved, rejected) => {
 		//成功
 		options.success = (res) => {
+			console.log("ressssss",res)
 			// if (Number(res.data.code) == 100) {
 			if(Number(res.data.code) == 405){
 				uni.showToast({
@@ -37,6 +38,16 @@ export function service(options = {}) {
 						url: '/pages/index/index'
 					})
 				},2000)
+			}else if(Number(res.data.code) == 100){
+				
+				if(res.data.msg == '您点击太快了,请稍后尝试'){
+					uni.showToast({
+						icon: 'none',
+						duration: 2000,
+						position: 'top',
+						title: `${res.data.msg}`
+					});
+				}
 			}
 				resolved(res.data);
 			// } else {

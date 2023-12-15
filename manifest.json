@@ -2,9 +2,12 @@
     "name" : "应急响应",
     "appid" : "__UNI__843A1A3",
     "description" : "",
-    "versionName" : "1.1.0",
+    "versionName" : "1.2.4",
     "versionCode" : 2,
     "transformPx" : false,
+    "networkTimeout" : {
+        "request" : 5000
+    },
     "app-plus" : {
         /* 5+App特有相关 */
         "usingComponents" : true,
