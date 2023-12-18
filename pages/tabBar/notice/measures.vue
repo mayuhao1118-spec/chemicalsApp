@@ -43,12 +43,12 @@
 						:maxCount="10"
 						style="margin-top: -10px;"
 					></u-upload>
-					<view :class="{pic: nameList.length>0}">
+					<!-- <view :class="{pic: nameList.length>0}">
 						<view class="picItem" v-for="(item,index) in nameList" :key="index">
 							<image src="../../../static/pic.png">
 							{{item.name}}
 						</view>
-					</view>
+					</view> -->
 			</view>
 		</view>
 		<view class="measures">

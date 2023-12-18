@@ -125,7 +125,7 @@
 							uni.setStorageSync('backMeasures','county')
 							let obj = {
 								title: this.title,
-								appPageResponseByIdRespDTOS: [item]
+								appPageResponseByIdRespDTOS: this.tableData //this.tableDate
 							}
 							console.log("obj",obj)
 							uni.setStorageSync('countyDetail', obj)

@@ -8492,31 +8492,6 @@ var render = function () {
                   },
                 },
               }),
-              _c(
-                "uni-view",
-                { class: _vm._$g(18, "c"), attrs: { _i: 18 } },
-                _vm._l(_vm._$g(19, "f"), function (item, index, $21, $31) {
-                  return _c(
-                    "uni-view",
-                    {
-                      key: item,
-                      staticClass: _vm._$g("19-" + $31, "sc"),
-                      attrs: { _i: "19-" + $31 },
-                    },
-                    [
-                      _c("v-uni-image", {
-                        attrs: {
-                          src: _vm._$g("20-" + $31, "a-src"),
-                          _i: "20-" + $31,
-                        },
-                      }),
-                      _vm._v(_vm._$g("19-" + $31, "t1-0")),
-                    ],
-                    1
-                  )
-                }),
-                1
-              ),
             ],
             1
           ),
@@ -8525,13 +8500,13 @@ var render = function () {
       ),
       _c(
         "uni-view",
-        { staticClass: _vm._$g(21, "sc"), attrs: { _i: 21 } },
+        { staticClass: _vm._$g(18, "sc"), attrs: { _i: 18 } },
         [
           _c(
             "u-button",
             {
-              staticClass: _vm._$g(22, "sc"),
-              attrs: { _i: 22 },
+              staticClass: _vm._$g(19, "sc"),
+              attrs: { _i: 19 },
               on: {
                 click: function ($event) {
                   return _vm.$handleViewEvent($event)
