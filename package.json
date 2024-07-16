@@ -6,6 +6,8 @@
   },
   "dependencies": {
     "autoprefixer": "^8.0.0",
+    "i": "^0.3.7",
+    "npm": "^10.8.1",
     "postcss-loader": "^8.1.1",
     "postcss-pxtorem": "^5.1.1"
   }

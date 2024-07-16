@@ -9,26 +9,26 @@ export function service(options = {}) {
 	if(uni.getStorageSync('tk')){
 		options.header = {
 			'Content-type': options.header || 'application/json',
-			'tk':uni.getStorageSync('tk'),
-			'uid': uni.getStorageSync('uid')
+			'Authorization':uni.getStorageSync('tk'),
+			// 'uid': uni.getStorageSync('uid')
 		};
 	}
 	else {
 		options.header = {
-			'Content-type': options.header || 'application/json'
+			'Content-type': options.header || 'application/json',
+			'Authorization': ''
 		};
 	}
 	return new Promise((resolved, rejected) => {
 		//成功
 		options.success = (res) => {
-			console.log("ressssss",res)
 			// if (Number(res.data.code) == 100) {
-			if(Number(res.data.code) == 405){
+			if(Number(res.data.code) == 403){
 				uni.showToast({
 					icon: 'none',
 					duration: 2000,
 					position: 'top',
-					title: `${res.data.msg}`
+					title: `${res.data.message}`
 				});
 				rejected(res.data.msg);
 				setTimeout(()=>{
@@ -38,14 +38,14 @@ export function service(options = {}) {
 						url: '/pages/index/index'
 					})
 				},2000)
-			}else if(Number(res.data.code) == 100){
+			}else if(Number(res.data.code) == 200){
 				
 				if(res.data.msg == '您点击太快了,请稍后尝试'){
 					uni.showToast({
 						icon: 'none',
 						duration: 2000,
 						position: 'top',
-						title: `${res.data.msg}`
+						title: `${res.data.message}`
 					});
 				}
 			}

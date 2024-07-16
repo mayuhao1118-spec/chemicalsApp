@@ -27,6 +27,7 @@ import uView from '@/uni_modules/uview-ui'
 import request from '@/common/request.js';
 Vue.prototype.$Z = request;
 Vue.use(uView)
+uni.$u.config.unit = 'rpx'
 export function createApp() {
   const app = createSSRApp(App)
   return {

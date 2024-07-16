@@ -39,6 +39,9 @@
 			return {
 			}
 		},
+    mounted(){
+
+    },
 		methods: {
 			click_page(item){
 				let page = '/' + item;
@@ -61,7 +64,7 @@
   box-shadow: 0 -3px 12px rgba(0,0,0,0.05);
 }
 .u-page__item__slot-icon{
-	width: 24px;
-	height: 24px;
+	width: 22px;
+	height: 22px;
 }
 </style>

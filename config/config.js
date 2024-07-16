@@ -2,7 +2,7 @@ const CONFIG = {
 	// 开发环境配置
 	development: {
 		// baseUrl: 'http://121.239.169.30:13001',
-		baseUrl: 'http://192.168.0.41:8086',
+		baseUrl: 'http://192.168.2.15:8082',
 	},
 	// 生产环境配置
 	production: {

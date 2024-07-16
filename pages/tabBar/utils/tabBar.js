@@ -7,35 +7,29 @@ const user_leader = [
 			},
 			{
 				"pagePath": "pages/tabBar/current/current",
-				"iconPath": "/static/notice1.png",
-				"selectedIconPath": "/static/notice1-selected.png",
-				"text": "信息"
+				"iconPath": "/static/notice.png",
+				"selectedIconPath": "/static/notice-sel.png",
+				"text": "课程"
 			},
-			// {
-			// 	"pagePath": "pages/tabBar/examine/examine",
-			// 	"iconPath": "/static/notice1.png",
-			// 	"selectedIconPath": "/static/notice1-selected.png",
-			// 	"text": "通知审核"
-			// },
 			{
-				"pagePath": "pages/tabBar/weather/weather",
-				"iconPath": "/static/weather.png",
-				"selectedIconPath": "/static/weather_sel.png",
-				"text": "气象"
+				"pagePath": "pages/tabBar/wearhouse/wearhouse",
+				"iconPath": "/static/wearhouse.png",
+				"selectedIconPath": "/static/wearhouse_sel.png",
+				"text": "刷题"
 			},
 			{
 				"pagePath": "pages/tabBar/count/count",
-				"iconPath": "/static/count.png",
-				"selectedIconPath": "/static/count_sel.png",
-				"text": "信息统计"
-			},
+				"iconPath": "/static/my.png",
+				"selectedIconPath": "/static/my_sel.png",
+				"text": "我的成绩"
+			}
 ]
 
 const user_other = [
 	{
 		"pagePath": "pages/tabBar/notice/notice",
-		"iconPath": "/static/notice1.png",
-		"selectedIconPath": "/static/notice1-selected.png",
+		"iconPath": "/static/notice.png",
+		"selectedIconPath": "/static/notice-sel.png",
 		"text": "工作通知"
 	},
 	{

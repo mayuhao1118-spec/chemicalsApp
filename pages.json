@@ -114,6 +114,18 @@
 			}
 		},
 		{
+			"path" : "pages/tabBar/firstPage/exam",
+			"style" :
+			{
+				"navigationStyle": "custom",
+				"navigationBarTitleText": "",
+				"enablePullDownRefresh": false,
+				"app-plus": {
+					"scrollIndicator": "none"
+				}
+			}
+		},
+		{
             "path" : "pages/tabBar/response/response",
             "style" :                                                                                    
             {
@@ -199,7 +211,19 @@
 			}
 		},
 		{
-		    "path" : "pages/tabBar/weather/weather",
+			"path" : "pages/tabBar/current/detail",
+			"style" :
+			{
+				"navigationStyle": "custom",
+				"navigationBarTitleText": "",
+				"enablePullDownRefresh": false,
+				"app-plus": {
+					"scrollIndicator": "none"
+				}
+			}
+		},
+		{
+		    "path" : "pages/tabBar/wearhouse/wearhouse",
 		    "style" :                                                                                    
 		    {
 				"navigationStyle": "custom",
@@ -209,6 +233,18 @@
 					"scrollIndicator": "none"
 				}
 		    }
+		},
+		{
+			"path" : "pages/tabBar/wearhouse/questions",
+			"style" :
+			{
+				"navigationStyle": "custom",
+				"navigationBarTitleText": "",
+				"enablePullDownRefresh": false,
+				"app-plus": {
+					"scrollIndicator": "none"
+				}
+			}
 		}
     ],
 	"globalStyle": {
@@ -248,7 +284,7 @@
 				"pagePath": "pages/tabBar/current/current"
 			},
 			{
-				"pagePath": "pages/tabBar/weather/weather"
+				"pagePath": "pages/tabBar/wearhouse/wearhouse"
 			}
 
 			
