@@ -201,11 +201,6 @@ export default {
     },
 
     getLesson(chapterId,courseId,id,resourceId){
-      // if(this.videoContext.src){
-      //   this.videoContext.stop()
-      //   this.videoContext.src = ''
-      // }
-      console.log(this.videoContext,666)
       this.selectedChapterId = chapterId
       this.selectedCourseId = courseId
       this.selectedPeriodId = id;
