@@ -14,8 +14,7 @@
 		</view>
     <view class="m-p-15">
       <view class="card-list">
-          <scroll-view scroll-y="true" class="scroll-Y" @scrolltoupper="upper"
-                       @scrolltolower="lower" lower-threshold="150" @scroll="scrollView" style="height:350px">
+          <scroll-view v-if="examList && examList.length>0" scroll-y="true" class="scroll-Y" @scrolltoupper="upper" @scrolltolower="lower" lower-threshold="150" @scroll="scrollView" style="height:350px">
             <view class="paper-card" v-for="(item,index) in examList" :key="index" @click="toDetail(item,2)">
               <view class="paper-card-l">
                 <view class="paper-card-t">{{item.examPaper.name}}</view>
@@ -34,6 +33,7 @@
               </view>
             </view>
           </scroll-view>
+          <u-empty v-else text="暂无已完成的考试记录" mode="list"></u-empty>
       </view>
       <view>
         <u-button @click="loginOut" type="primary" text="退出登录" style="width: 80%" shape="circle"></u-button>
@@ -193,7 +193,7 @@
     .paper-card{
       width: calc(100% - 30px);
       background: #fff;
-      border-radius: 16px;
+      border-radius: 20px;
       padding: 15px;
       margin: 0 auto 15px;
       //position: relative;

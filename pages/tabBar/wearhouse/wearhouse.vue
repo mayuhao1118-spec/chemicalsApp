@@ -215,7 +215,7 @@
   .card-i{
     width: calc(100% - 30px);
     background: #fff;
-    border-radius: 16px;
+    border-radius: 20px;
     padding: 15px;
     margin: 0 auto 15px;
     position: relative;
