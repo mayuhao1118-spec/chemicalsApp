@@ -291,6 +291,8 @@ export default {
 }
 .videoWrap {
 	background: #fff;
+  border-radius: 0 0 20px 20px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
 
 	.videoBox {
 		width: 100%;

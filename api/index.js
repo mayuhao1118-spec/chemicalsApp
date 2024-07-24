@@ -16,6 +16,13 @@ export function loginOut(data) {
 	})
 }
 
+export function getUserInfo(id) {
+	return service({
+		url: `/api/app/student/${id}`,
+		method: 'GET'
+	})
+}
+
 export function getLastApp(data) {
   return service({
 		url: '/app/version/last',

@@ -194,6 +194,18 @@
 		    }
 		},
 		{
+			"path" : "pages/tabBar/count/countDetail",
+			"style" :
+			{
+				"navigationStyle": "custom",
+				"navigationBarTitleText": "",
+				"enablePullDownRefresh": false,
+				"app-plus": {
+					"scrollIndicator": "none"
+				}
+			}
+		},
+		{
 		    "path" : "pages/tabBar/current/current",
 			"style" :
 			{

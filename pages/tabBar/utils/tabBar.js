@@ -21,7 +21,7 @@ const user_leader = [
 				"pagePath": "pages/tabBar/count/count",
 				"iconPath": "/static/my.png",
 				"selectedIconPath": "/static/my_sel.png",
-				"text": "我的成绩"
+				"text": "我的"
 			}
 ]
 
