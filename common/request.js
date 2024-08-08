@@ -69,8 +69,8 @@ export function service(options = {}) {
 				icon: "none",
 				title: '服务响应失败'
 			});
-			uni.clearStorageSync();
-			uni.clearStorage();
+			uni.clearStorageSync()
+			uni.clearStorage()
 			uni.navigateTo({
 				url: '/pages/index/index'
 			})

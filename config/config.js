@@ -6,7 +6,7 @@ const CONFIG = {
 	},
 	// 生产环境配置
 	production: {
-		baseUrl: 'http://192.168.0.41:8086',
+		baseUrl: 'http://47.108.222.15:8000',
 		
 	}
  

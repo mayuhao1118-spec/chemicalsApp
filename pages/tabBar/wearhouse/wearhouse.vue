@@ -96,7 +96,7 @@
         getQuizHouse(t.classParams).then(res => {
           if(res.code == 200) {
             let list = res.data.list?res.data.list: [];
-            if (res.pageNum != 1) {
+            if (res.data.pageNum != 1) {
               t.quizList = t.quizList.concat(list)
             } else {
               t.quizList = list
