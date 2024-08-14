@@ -65,6 +65,8 @@
   border-radius: 99px;
   overflow: hidden;
   box-shadow: 0 -6px 10px rgba(150, 150, 150, 0.1), 0 6px 10px rgba(150, 150, 150, 0.1);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
 
   /deep/ .u-tabbar .u-border-top{
     border-color: rgba(0,0,0,0) !important;
