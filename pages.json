@@ -25,18 +25,6 @@
 			}
 		},
 		{
-			"path" : "pages/tabBar/firstPage/exam",
-			"style" :
-			{
-				"navigationStyle": "custom",
-				"navigationBarTitleText": "",
-				"enablePullDownRefresh": false,
-				"app-plus": {
-					"scrollIndicator": "none"
-				}
-			}
-		},
-		{
 		    "path" : "pages/tabBar/count/count",
 		    "style" :                                                                                    
 		    {
@@ -66,6 +54,18 @@
 			}
 		},
 		{
+			"path" : "pages/tabBar/count/productDetail",
+			"style" :
+			{
+				"navigationStyle": "custom",
+				"navigationBarTitleText": "",
+				"enablePullDownRefresh": false,
+				"app-plus": {
+					"scrollIndicator": "none"
+				}
+			}
+		},
+		{
 		    "path" : "pages/tabBar/current/current",
 			"style" :
 			{
@@ -79,42 +79,6 @@
 						"color": "#000000",
 						"style": "circle"
 					}
-				}
-			}
-		},
-		{
-			"path" : "pages/tabBar/current/detail",
-			"style" :
-			{
-				"navigationStyle": "custom",
-				"navigationBarTitleText": "",
-				"enablePullDownRefresh": false,
-				"app-plus": {
-					"scrollIndicator": "none"
-				}
-			}
-		},
-		{
-		    "path" : "pages/tabBar/wearhouse/wearhouse",
-		    "style" :                                                                                    
-		    {
-				"navigationStyle": "custom",
-			    "navigationBarTitleText": "",
-			    "enablePullDownRefresh": false,
-				"app-plus": {
-					"scrollIndicator": "none"
-				}
-		    }
-		},
-		{
-			"path" : "pages/tabBar/wearhouse/questions",
-			"style" :
-			{
-				"navigationStyle": "custom",
-				"navigationBarTitleText": "",
-				"enablePullDownRefresh": false,
-				"app-plus": {
-					"scrollIndicator": "none"
 				}
 			}
 		}
@@ -142,13 +106,7 @@
 			},
 			{
 				"pagePath": "pages/tabBar/current/current"
-			},
-			{
-				"pagePath": "pages/tabBar/wearhouse/wearhouse"
 			}
-
-			
-
 		]
 	}
 }
