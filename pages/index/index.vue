@@ -239,7 +239,7 @@
     transform: translate(-50%, -50%)
   }
   50% {
-    transform: translate(-50%, calc(-50% + 8px))
+    transform: translate(-50%, calc(-50% + 12rpx))
   }
 }
 
