@@ -30,7 +30,7 @@
 
           </view>
           <view class="info-id" @click="resetPwd()">
-            <span>重置密码</span><u-icon name="edit-pen" color="#e6e6e6" size="16"></u-icon>
+            <span>修改密码</span><u-icon name="edit-pen" color="#e6e6e6" size="16"></u-icon>
           </view>
         </view>
       </view>
@@ -57,7 +57,7 @@
         <u-button @click="loginOut" type="primary" text="退出登录" style="width: 80%" shape="circle"></u-button>
       </view>
     </view>
-    <u-modal :show="showModal" title="重置密码" :showConfirmButton="false" :closeOnClickOverlay="true" ref="uModal" :asyncClose="true" @close="closeModal()">
+    <u-modal :show="showModal" title="修改密码" :showConfirmButton="false" :closeOnClickOverlay="true" ref="uModal" :asyncClose="true" @close="closeModal()">
       <view>
         <u--form labelPosition="top" labelWidth="120" :model="pwdForm" :rules="rules" ref="uForm">
           <u-form-item
@@ -260,7 +260,7 @@
             if(r.code == 200){
               t.$refs.uToast.show({
                 type: 'default',
-                message: '密码已重置，请重新登录',
+                message: '密码已修改，请重新登录',
                 duration: 1000
               })
               loginOut().then(res=>{
