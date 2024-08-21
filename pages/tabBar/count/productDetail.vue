@@ -8,7 +8,7 @@
       <view style="display: flex; flex-direction: column;">
         <view class="navBar">
           <u-icon name="arrow-left" color="black" size="17" style="margin-left: 8px;" @click="goBack" />
-          <view class="barText">我的操作</view>
+          <view class="barText">成品操作记录</view>
         </view>
       </view>
     </view>
