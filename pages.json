@@ -30,14 +30,9 @@
 		    {
 				"navigationStyle": "custom",
 		        "navigationBarTitleText": "",
-		        "enablePullDownRefresh": true,
+		        "enablePullDownRefresh": false,
 				"app-plus": {
-					"scrollIndicator": "none",
-					"pullToRefresh": {
-						"support": true,
-						"color": "#000000",
-						"style": "circle"
-					}
+					"scrollIndicator": "none"
 				}
 		    }
 		},
@@ -71,14 +66,9 @@
 			{
 				"navigationStyle": "custom",
 				"navigationBarTitleText": "",
-				"enablePullDownRefresh": true,
+				"enablePullDownRefresh": false,
 				"app-plus": {
-					"scrollIndicator": "none",
-					"pullToRefresh": {
-						"support": true,
-						"color": "#000000",
-						"style": "circle"
-					}
+					"scrollIndicator": "none"
 				}
 			}
 		}

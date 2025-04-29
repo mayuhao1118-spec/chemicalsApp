@@ -2,7 +2,7 @@
 	import {getLastApp} from 'api/index.js';
 	import VUE_APP_BASE_URL from 'common/constant.js'
 	
-var jpushModule = uni.requireNativePlugin("JG-JPush")
+// var jpushModule = uni.requireNativePlugin("JG-JPush")
 	export default {
 		data() {
 			return {

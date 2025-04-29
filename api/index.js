@@ -64,9 +64,9 @@ export function getHazmatFlowByCode(data) {
 }
 
 // 领用
-export function postHazmatUse(hazmatId) {
+export function postHazmatUse(hazmatId,used) {
 	return service({
-		url: `/api/app/hazmat/hazmatUse/${hazmatId}`,
+		url: `/api/app/hazmat/hazmatUse/${hazmatId}?used=${used}`,
 		method: 'POST',
 	})
 }
