@@ -2,7 +2,7 @@
 import Vue from 'vue'
 import Vuex from 'vuex'
 Vue.use(Vuex)
-import tabBar from '@/pages/tabBar/utils/tabBar.js' // 引入刚刚创建的tabBar.js
+import tabBar from '@/pages/utils/tabBar.js' // 引入刚刚创建的tabBar.js
 const store = new Vuex.Store({
 	state: {
 		tabBarList: [],

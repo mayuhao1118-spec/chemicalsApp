@@ -1,23 +1,35 @@
 {
-	"easycom": {
-			"^u-(.*)": "@/uni_modules/uview-ui/components/u-$1/u-$1.vue"
-		},
 	"pages": [
 		{
-		    "path" : "pages/index/index",
+			"path": "pages/index/index",
+			"style": {
+				"navigationStyle": "custom",
+				"navigationBarTitleText": ""
+			}
+		},
+		{
+		    "path" : "pages/chemical/index",
 		    "style" :                                                                                    
 		    {
 				"navigationStyle": "custom",
-		        "navigationBarTitleText": "",
+			    "navigationBarTitleText": "",
 		        "enablePullDownRefresh": false
 		    }
 		},
 		{
-		    "path" : "pages/tabBar/firstPage/firstPage",
-			"style" :
-			{
+		    "path" : "pages/educate/index",
+		    "style" :                                                                                    
+		    {
 				"navigationStyle": "custom",
 			    "navigationBarTitleText": "",
+		        "enablePullDownRefresh": false
+		    }
+		},
+		{
+		    "path" : "pages/chemical/firstPage/firstPage",
+			"style" :
+			{
+				"navigationBarTitleText": "首页",
 			    "enablePullDownRefresh": false,
 				"app-plus": {
 					"scrollIndicator": "none"
@@ -25,11 +37,10 @@
 			}
 		},
 		{
-		    "path" : "pages/tabBar/count/count",
+		    "path" : "pages/chemical/count/count",
 		    "style" :                                                                                    
 		    {
-				"navigationStyle": "custom",
-		        "navigationBarTitleText": "",
+				"navigationBarTitleText": "我的",
 		        "enablePullDownRefresh": false,
 				"app-plus": {
 					"scrollIndicator": "none"
@@ -37,11 +48,10 @@
 		    }
 		},
 		{
-			"path" : "pages/tabBar/count/countDetail",
+			"path" : "pages/chemical/count/countDetail",
 			"style" :
 			{
-				"navigationStyle": "custom",
-				"navigationBarTitleText": "",
+				"navigationBarTitleText": "危化品操作记录",
 				"enablePullDownRefresh": false,
 				"app-plus": {
 					"scrollIndicator": "none"
@@ -49,11 +59,10 @@
 			}
 		},
 		{
-			"path" : "pages/tabBar/count/productDetail",
+			"path" : "pages/chemical/count/productDetail",
 			"style" :
 			{
-				"navigationStyle": "custom",
-				"navigationBarTitleText": "",
+				"navigationBarTitleText": "成品操作记录",
 				"enablePullDownRefresh": false,
 				"app-plus": {
 					"scrollIndicator": "none"
@@ -61,11 +70,86 @@
 			}
 		},
 		{
-		    "path" : "pages/tabBar/current/current",
+		    "path" : "pages/chemical/current/current",
 			"style" :
 			{
-				"navigationStyle": "custom",
-				"navigationBarTitleText": "",
+				"navigationBarTitleText": "记录查询",
+				"enablePullDownRefresh": false,
+				"app-plus": {
+					"scrollIndicator": "none"
+				}
+			}
+		},
+		{
+			"path": "pages/educate/firstPage/firstPage",
+			"style": {
+				"navigationBarTitleText": "首页"
+			}
+		},
+		{
+			"path": "pages/educate/firstPage/exam",
+			"style": {
+				"navigationBarTitleText": "题目内容",
+				"enablePullDownRefresh": false,
+				"app-plus": {
+					"scrollIndicator": "none"
+				}
+			}
+		},
+		{
+			"path": "pages/educate/count/count",
+			"style": {
+				"navigationBarTitleText": "我的",
+				"enablePullDownRefresh": false,
+				"app-plus": {
+					"scrollIndicator": "none"
+				}
+			}
+		},
+		{
+			"path": "pages/educate/count/countDetail",
+			"style": {
+				"navigationBarTitleText": "我的成绩",
+				"enablePullDownRefresh": false,
+				"app-plus": {
+					"scrollIndicator": "none"
+				}
+			}
+		},
+		{
+			"path": "pages/educate/current/current",
+			"style": {
+				"navigationBarTitleText": "课程",
+				"enablePullDownRefresh": false,
+				"app-plus": {
+					"scrollIndicator": "none"
+				}
+			}
+		},
+		{
+			"path": "pages/educate/current/detail",
+			"style": {
+				"navigationBarTitleText": "课程详情",
+				"enablePullDownRefresh": false,
+				"app-plus": {
+					"scrollIndicator": "none"
+				}
+			}
+		},
+		{
+			"path": "pages/educate/wearhouse/wearhouse",
+			"style": {
+				"navigationBarTitleText": "刷题",
+				"enablePullDownRefresh": false,
+				"app-plus": {
+					"scrollIndicator": "none"
+				}
+			}
+		},
+		{
+			"path": "pages/educate/wearhouse/questions",
+			"style": {
+				"navigationBarTitleText": "题目内容",
 				"enablePullDownRefresh": false,
 				"app-plus": {
 					"scrollIndicator": "none"
@@ -87,15 +171,46 @@
 		"selectedColor": "#48bff4",
 		"color": "#444444",
 		"custom": true,
-		"list": [
-			{
-				"pagePath": "pages/tabBar/firstPage/firstPage"
+		"list": [{
+				"pagePath": "pages/chemical/firstPage/firstPage",
+				"iconPath": "static/home.png",
+				"selectedIconPath": "static/home_sel.png",
+				"text": "首页"
 			},
 			{
-				"pagePath": "pages/tabBar/count/count"
+				"pagePath": "pages/chemical/current/current",
+				"iconPath": "/static/wearhouse.png",
+				"selectedIconPath": "/static/wearhouse_sel.png",
+				"text": "记录查询"
 			},
 			{
-				"pagePath": "pages/tabBar/current/current"
+				"pagePath": "pages/chemical/count/count",
+				"iconPath": "/static/my.png",
+				"selectedIconPath": "/static/my_sel.png",
+				"text": "我的"
+			},
+			{
+				"pagePath": "pages/educate/firstPage/firstPage",
+				"iconPath": "static/home.png",
+				"selectedIconPath": "static/home_sel.png",
+				"text": "首页"
+			},
+			{
+				"pagePath": "pages/educate/current/current",
+				"iconPath": "/static/notice.png",
+				"selectedIconPath": "/static/notice-sel.png",
+				"text": "课程"
+			}, {
+				"pagePath": "pages/educate/wearhouse/wearhouse",
+				"iconPath": "/static/wearhouse.png",
+				"selectedIconPath": "/static/wearhouse_sel.png",
+				"text": "刷题"
+			},
+			{
+				"pagePath": "pages/educate/count/count",
+				"iconPath": "/static/my.png",
+				"selectedIconPath": "/static/my_sel.png",
+				"text": "我的"
 			}
 		]
 	}

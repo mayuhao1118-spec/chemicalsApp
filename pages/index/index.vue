@@ -1,274 +1,228 @@
 <template>
-	<view class="box">
-    <view class="topContainer">
-      <image :src="loginTop" class="topImg" mode="widthFix"></image>
-      <image :src="loginPic" class="topPic" mode="widthFix"></image>
-    </view>
-
-    <view class="main">
-      <view class="header">
-        <view class="titleFirst">
-          你好~<br/>欢迎来到危化品全生命周期管理平台</view>
-      </view>
-      <view>
-        <u-form :model="form" ref="uForm" class="form" >
-          <u-form-item style="width: 80%;"><u-input v-model="form.username" :class="{'isFocused': userFocused}" placeholder="请输入用户名" @focus="focusUser"/></u-form-item>
-          <u-form-item style="margin-top: 10px;width: 80%;" >
-            <u-input v-model="form.password" :class="{'isFocused': codeFocused}" :password="isPwd" placeholder="请输入密码" @focus="focusCode">
-              <template slot="suffix">
-                <u-icon :name="isPwd?'eye':'eye-off'" color="#999" size="20" @click="isPwd = !isPwd"></u-icon>
-              </template>
-            </u-input>
-          </u-form-item>
-          <u-form-item style="margin-top: 10px;width: 80%;">
-            <u-button class="loginBtn" :loading="isLogining" style="width: 100%;height: 56px;border-radius: 28px" @click="Login" type="primary">登录</u-button>
-          </u-form-item>
-        </u-form>
-      </view>
-    </view>
-    <view class="footer">
-      当前版本：1.2
-    </view>
+	<view>
+		<view class="page-content">
+			<view class="navBtn" @click="toReview()" hover-class="btn-click" :hover-stay-time="100" :hover-start-time="0">
+				<view class="icon-wrapper">
+					<view class="icon-bg">
+						<u-image radius="16px" :show-loading="true" :src="chemicalIcon"
+							mode="aspectFill">
+						</u-image>
+					</view>
+				</view>
+				<view class="cardTit">
+					危化品全生命周期管理
+				</view>
+			</view>
+			<view class="navBtn" @click="toEducate()" hover-class="btn-click" :hover-stay-time="100" :hover-start-time="0">
+				<view class="icon-wrapper">
+					<view class="icon-bg">
+						<u-image radius="16px" :show-loading="true" :src="educateIcon"
+							mode="aspectFill">
+						</u-image>
+					</view>
+				</view>
+				<view class="cardTit">
+					安全教育考试
+				</view>
+			</view>
+		</view>
 	</view>
 </template>
 
 <script>
-	import {login,getLastApp} from '../../api/index.js';
-	import store from '@/store/index.js'
-	import VUE_APP_BASE_URL from '../../common/constant.js'
-  import loginTop from '../../static/loginBg.png'
-  import loginPic from '../../static/loginPic.png'
+	import config from '../../common/constant.js';
+	import educateIcon from '../../static/educate-icon.png'
+	import chemicalIcon from '../../static/chemical-icon.png'
 	export default {
+		components: {},
 		data() {
 			return {
-        loginTop: loginTop,
-        loginPic: loginPic,
-        userFocused: false,
-        codeFocused: false,
-				form: {
-					username: '',
-					password: '',
-          code: '',
-          uuid: ''
-				},
-        isPwd: true,
-				type: '',
-				isLogining: false
+				educateIcon: educateIcon,
+				chemicalIcon: chemicalIcon,
 			}
-		},
-		onShow() {
-			if(uni.getStorageSync('name') && uni.getStorageSync('pwd')){
-			}else{
-				uni.clearStorageSync();
-				uni.clearStorage();
-			}
+
 		},
 		onLoad() {
+			
+		},
+		onShow() {
+			wx.hideHomeButton()
+		},
+		created() {
+
+		},
+		mounted() {
+
 		},
 		methods: {
-      base64Encode(str) {
-        return btoa(unescape(encodeURIComponent(str)));
-      },
-			Login(){
-        if(this.form.username == ''){
-          uni.showToast({
-            title: '请输入用户名',
-            duration: 1000
-          })
-          return
-        }
-        if(this.form.password == ''){
-          uni.showToast({
-            title: '请输入密码',
-            duration: 1000
-          })
-          return
-        }
-				this.isLogining = true;
-        // this.form.password = this.base64Encode(this.form.password)
-        const {username,password,code,uuid} = this.form
-        const data = {username,password,code,uuid}
-        data.password = this.base64Encode(data.password)
-        uni.removeStorageSync('tk');
-				login(data).then(res => {
-					if (res.code === 200) {
-						this.isLogining = false;
-						 //登录成功后
-						 //设置别名
-						// jpushModule.setAlias({
-						// 	'alias': this.phone,
-						// 	'sequence': 1
-						// })
-						uni.setStorageSync("name", this.form.username);
-						uni.setStorageSync("pwd", this.form.password);
-						uni.setStorageSync("tk", res.data.token);
-						uni.setStorageSync("uid",res.data.id);
-						uni.setStorageSync('user', res.data);
-						// uni.setStorageSync('unittype',res.data.unittype);
-						// uni.setStorageSync('roleName', res.data.role.roleName);
-		// 				if(res.data.role.roleName == '工作人员'){
-		// 					this.$store.commit('setRoleId', 'user_other');
-		// 					uni.switchTab({
-		// 					     url: '/pages/tabBar/notice/notice'
-		// 					  });
-		// 				}else if (res.data.role.roleName == '管理员'){
-		// 					this.$store.commit('setRoleId', '');
-		// 					uni.showToast({
-		// 						icon: "none",
-		// 						title: '管理员请使用平台登录'
-		// 					});
-		// 				}else{
-							this.$store.commit('setRoleId', 'user_leader');
-							uni.switchTab({
-                url: '/pages/tabBar/firstPage/firstPage'
-              })
-		// 				}
-					}else{
-						uni.showToast({
-							icon: "none",
-							title: res.message
-						});
-						this.form.password = '';
-						this.isLogining = false;
-					}
-				}).catch(err=>{
-          this.form.password = '';
-					this.isLogining = false;
-				})
-			},
-
-
-      focusUser(){
-        this.userFocused = true
-        this.codeFocused = false
-      },
-      focusCode(){
-        this.codeFocused = true
-        this.userFocused = false
-      }
+			toReview() {
+			      config.switchToChemical()
+			      uni.redirectTo({
+			        url: '/pages/chemical/index'
+			      })
+			    },
+			    toEducate() {
+			      config.switchToEducate()
+			      uni.redirectTo({
+			        url: '/pages/educate/index'
+			      })
+			    },
 		}
 	}
 </script>
 
-<style scoped lang="scss">
-.box{
-	width: 100%;
-	height: 100vh;
-  background: #f5f5f5;
-	display: flex;
-	flex-direction: column;
-}
+<style lang="scss" scoped>
+	.page-content {
+		box-sizing: border-box;
+		padding: 60rpx;
+		width: 100%;
+		height: 100vh;
+		display: flex;
+		gap: 40rpx;
+		flex-direction: column;
+		justify-content: center;
+		background: linear-gradient(160deg, #f2f6fa 0%, #e9eef4 100%);
+		position: relative;
+		overflow: hidden;
+		
+		&::before {
+			content: '';
+			position: absolute;
+			top: -15%;
+			right: -15%;
+			width: 70%;
+			height: 70%;
+			background: radial-gradient(circle, rgba(0, 172, 238, 0.06) 0%, transparent 55%);
+			border-radius: 50%;
+			pointer-events: none;
+		}
+		
+		&::after {
+			content: '';
+			position: absolute;
+			bottom: -15%;
+			left: -15%;
+			width: 70%;
+			height: 70%;
+			background: radial-gradient(circle, rgba(102, 126, 234, 0.05) 0%, transparent 55%);
+			border-radius: 50%;
+			pointer-events: none;
+		}
 
-.topContainer {
-  position: relative; /* 新增容器，并设置相对定位 */
-  width: 100%;
-}
+		.navBtn {
+			padding: 44rpx 40rpx;
+			box-sizing: border-box;
+			background: #ffffff;
+			border-radius: 32rpx;
+			display: flex;
+			flex-direction: column;
+			align-items: center;
+			gap: 24rpx;
+			position: relative;
+			overflow: hidden;
+			transition: all 0.25s ease;
+			box-shadow: 0 8rpx 24rpx rgba(0, 0, 0, 0.04), 0 2rpx 4rpx rgba(0, 0, 0, 0.02);
+			
+			&::before {
+				content: '';
+				position: absolute;
+				top: 0;
+				left: 0;
+				right: 0;
+				height: 4rpx;
+				background: linear-gradient(90deg, transparent 0%, #00acee 40%, #00acee 60%, transparent 100%);
+				opacity: 0;
+				transition: opacity 0.25s ease;
+			}
+			
+			&::after {
+				content: '';
+				position: absolute;
+				bottom: 0;
+				left: 10%;
+				right: 10%;
+				height: 2rpx;
+				background: linear-gradient(90deg, transparent 0%, rgba(0, 172, 238, 0.3) 50%, transparent 100%);
+				transform: scaleX(0);
+				transition: transform 0.25s ease;
+			}
+			
+			.icon-wrapper {
+				transition: transform 0.25s ease;
+				
+				.icon-bg {
+					transition: all 0.25s ease;
+				}
+			}
+			
+			.cardTit {
+				font-size: 32rpx;
+				font-weight: 600;
+				color: #2c3e50;
+				display: flex;
+				align-items: center;
+				gap: 12rpx;
+				transition: all 0.25s ease;
+			}
 
-.topImg{
-  width: 100%;
-}
-.topPic{
-  width: 80%;
-  position: absolute;
-  top: 50%;
-  left: 50%;
-  transform: translate(-50%, -50%);
-  animation: float 3s ease-in-out infinite;
-}
-
-@keyframes float {
-  0%, 100% {
-    transform: translate(-50%, -50%)
-  }
-  50% {
-    transform: translate(-50%, calc(-50% + 15rpx))
-  }
-}
-
-.main{
-  width: 100%;
-  margin-top: 24rpx;
-  display: flex;
-  flex-direction: column;
-  justify-content: left;
-}
-
-.header {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-}
-.footer{
-  width: 100%;
-  position: fixed;
-  bottom: 24rpx;
-  text-align: center;
-  font-size: 22rpx;
-  color: #999;
-}
-.titleFirst{
-  width: 80%;
-	font-size: 34rpx;
-  line-height: 1.5;
-  font-weight: bold;
-  letter-spacing: 2px;
-	color: #333;
-}
-
-.titleSecond{
-	text-align: center;
-	font-size: 19px;
-	color: #fff;
-	margin-top: 10px;
-}
-.form{
-	width: 100%;
-	display: flex;
-	flex-direction: column;
-	align-items: center;
-  margin-top: 40rpx;
-}
-
-.u-input{
-  border-color: #f5f5f5 !important;
-  border-radius: 99px;
-  background: #f5f5f5;
-  padding: 15px 20px !important;
-  box-shadow: 0px -6px 10px rgba(255, 255, 255, 1), 0px 4px 15px rgba(0, 0, 0, 0.1)!important;
-  transition: box-shadow .1s ease !important;
-
-  &:active{
-    box-shadow: 0px -6px 10px rgba(255, 255, 255, 1), 0px 4px 15px rgba(0, 0, 0, 0.1),0px 3px 6px rgba(0, 0, 0, 0.1) inset !important;
-  }
-}
-
-.isFocused{
-  background: #fff;
-  border-width: 2px !important;
-  border-color: #fff !important;
-  box-shadow: 0px -6px 10px rgba(255, 255, 255, 1), 0px 4px 15px rgba(0, 0, 0, 0.1),0px 3px 6px rgba(0, 0, 0, 0.1) inset !important;
-}
-
-.loginPsw{
-	margin-bottom: 20px;
-	display: flex;
-	justify-content: space-between;
-}
-
-.loginBtn{
-  border: 2px solid rgba(255,255,255,.8);
-  letter-spacing: 10px;
-  box-shadow: 0 2px 4px rgba(0,0,0,.2);
-  background-image: linear-gradient(#41a2ff,#0f7ff9);
-  transition: box-shadow .15s ease !important;
-  font-size: 30rpx;
-}
-
-.loginBtn:active{
-  box-shadow: 0 2px 4px rgba(0,0,0,0);
-  background-image: linear-gradient(#0f7ff9,#41a2ff);
-}
-
+			&.btn-click {
+				transform: scale(0.98);
+				background: #f8fafc;
+				box-shadow: 0 4rpx 12rpx rgba(0, 0, 0, 0.08);
+				
+				&::before {
+					opacity: 0.1;
+				}
+				
+				&::after {
+					transform: scaleX(1);
+				}
+				
+				.icon-wrapper {
+					transform: scale(0.96);
+				}
+				
+				.cardTit {
+					color: #00acee;
+					transform: translateX(4rpx);
+				}
+			}
+			
+			::v-deep .u-image{
+				width: 100rpx !important;
+				height: 100rpx !important;
+				transition: all 0.25s ease;
+				
+				image{
+					width: 100rpx !important;
+					height: 100rpx !important;
+				}
+			}
+		}
+	}
+	
+	.navBtn {
+		position: relative;
+		
+		&::before {
+			content: '';
+			position: absolute;
+			top: 50%;
+			left: 50%;
+			width: 0;
+			height: 0;
+			border-radius: 50%;
+			background: rgba(0, 172, 238, 0.15);
+			transform: translate(-50%, -50%);
+			transition: width 0.3s, height 0.3s;
+			pointer-events: none;
+			z-index: 1;
+		}
+		
+		&:active::before {
+			width: 400rpx;
+			height: 400rpx;
+		}
+	}
 
 </style>

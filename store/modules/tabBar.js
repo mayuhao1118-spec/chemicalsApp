@@ -1,4 +1,4 @@
-// import tabBar from '../../pages/tabBar/utils/tabBar.js';
+// import tabBar from '../../pages/educate/utils/tabBar.js';
 
 // // //测试
 
